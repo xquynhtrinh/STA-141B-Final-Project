@@ -28,7 +28,10 @@ Full final report could be found in the [here.](STA_141B_Final_Project_Doherty_T
 
 ## Usage
 1. Install Dependencies
-``` pip install selenium beautifulsoup4 requests pandas matplotlib numpy```
+
+``` 
+pip install selenium beautifulsoup4 requests pandas matplotlib numpy
+```
 2. Run Scrapers
 
 [Grocery.ipynb](Grocery.ipynb)
