@@ -34,11 +34,9 @@ pip install selenium beautifulsoup4 requests pandas matplotlib numpy
 ```
 2. Run Scrapers
 
-[Grocery.ipynb](Grocery.ipynb)
-
-[Movies.ipynb](Movies.ipynb)
-
-[TV_shows.ipynb](TV_shows.ipynb)
+- [Grocery.ipynb](Grocery.ipynb)
+- [Movies.ipynb](Movies.ipynb)
+- [TV_shows.ipynb](TV_shows.ipynb)
 
 ## Contributors
 - **Alli Doherty:** Grocery data scraping (Target), report synthesis.
