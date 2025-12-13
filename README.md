@@ -9,7 +9,7 @@ Getting sick in college is a logistical and financial burden. This project utili
 1. **Price Compares:** Scrapes real-time pricing from major grocery retailers (Target vs. Raley’s) to find the cheapest "recovery basket" (medicine + soup).
 2. **Recommends Entertainment:** Queries the TMDb API to curate top-rated, "comfort" movies and "bingeable" TV shows based on custom engagement metrics.
 
-Full final report could be found in the [here.](main/STA_141B_Final_Project_Doherty_Trinh_Mueller_Raygoza.pdf)
+Full final report could be found in the [here.](STA_141B_Final_Project_Doherty_Trinh_Mueller_Raygoza.pdf)
 ## Key Features & Tech
 - **Grocery Scraper:** Compares real-time prices at Target vs. Raley’s using Selenium & BeautifulSoup.
 - **Entertainment Engine:** Fetches movies/TV via TMDb API and ranks them by "Bingeability" and "Comfort".
